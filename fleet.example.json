@@ -1,0 +1,1 @@
+[{"channel":"beta","deployment":"self-hosted","exposed_after_cutoff":"yes","internet":"yes","kb_feedback":"yes","name":"msp-beta","review":"not-done","version":"2.260.0"},{"channel":"stable","deployment":"self-hosted","internet":"yes","kb_feedback":"no","name":"msp-stable","review":"done","version":"2.250.115"}]
